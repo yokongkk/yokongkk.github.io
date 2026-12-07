@@ -1,0 +1,935 @@
+/* ==========================================================================
+   Yongxin (Kiki) Kong — Minimalist Academic Website
+   Pure #FFFFFF canvas · max-width 760px · Unified Nunito Sans typography
+   ========================================================================== */
+
+:root {
+  --bg: #FFFFFF;
+  --bg-subtle: #F9FAFB;
+  --ink: #111827;
+  --ink-secondary: #4B5563;
+  --ink-muted: #6B7280;
+  --link: #0F766E;
+  --link-hover: #115E59;
+  --border: #E5E7EB;
+  --container-max: 1020px;
+  --font-main: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  background-color: var(--bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-main);
+  font-size: 15px;
+  line-height: 1.66;
+  font-optical-sizing: none;
+  text-rendering: optimizeLegibility;
+}
+
+strong,
+b {
+  font-weight: 700;
+  color: #000000;
+}
+
+a strong,
+a b {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+code {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-main);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   Layout Container & Minimal Top Header
+   ========================================================================== */
+.wrap {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header {
+  padding: 28px 0 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-name {
+  font-family: var(--font-main);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.site-name:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 15px;
+}
+
+.site-nav a {
+  color: var(--ink-secondary);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.site-nav a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Main Sections & Headings
+   ========================================================================== */
+main {
+  padding-top: 40px;
+  padding-bottom: 72px;
+}
+
+.content-section {
+  margin-top: 52px;
+}
+
+.content-section:first-child {
+  margin-top: 0;
+}
+
+.section-bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+
+.section-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.section-more {
+  font-size: 15px;
+  color: var(--link);
+}
+
+.page-intro {
+  margin-bottom: 40px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.page-lead {
+  color: var(--ink-secondary);
+  font-size: 15px;
+}
+
+/* ==========================================================================
+   Home Block 1: Hero Bio & Portrait
+   ========================================================================== */
+.hero-split {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.hero-bio-col {
+  flex: 1 1 68%;
+  min-width: 0;
+}
+
+.hero-bio-col p + p {
+  margin-top: 14px;
+}
+
+.hero-questions-label {
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.hero-questions {
+  margin: 0 0 14px;
+  padding-left: 20px;
+}
+
+.hero-questions li {
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+
+.hero-questions li:last-child {
+  margin-bottom: 0;
+}
+
+.hero-collab {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.hero-media-col {
+  flex: 0 0 24%;
+  max-width: 235px;
+}
+
+.hero-portrait {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background-color: #F3F4F6;
+}
+
+.slash-links {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+.slash-links a {
+  color: var(--link);
+  white-space: nowrap;
+}
+
+.slash-sep {
+  color: #9CA3AF;
+  user-select: none;
+}
+
+/* ==========================================================================
+   Home Block 2: What's New
+   ========================================================================== */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  margin-bottom: 9px;
+  font-size: 15px;
+}
+
+.news-item:last-child {
+  margin-bottom: 0;
+}
+
+.news-date {
+  font-family: var(--font-main);
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.news-text {
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   Publications List — Clean CNS Reference Format (cns.iu.edu/publications)
+   ========================================================================== */
+.pub-list,
+.ref-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ref-item {
+  margin-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.66;
+  color: var(--ink);
+}
+
+.ref-item:last-child {
+  margin-bottom: 0;
+}
+
+.ref-item strong {
+  font-weight: 700;
+  color: #000000;
+}
+
+.ref-item a {
+  color: var(--link);
+  word-break: break-word;
+}
+
+.pub-links {
+  margin-top: 6px;
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Home Block 4: Consortium & Field Moments (3-Photo Row)
+   ========================================================================== */
+.moments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.moment-card {
+  margin: 0;
+}
+
+.photo-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: zoom-in;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.moment-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 45%;
+  border-radius: 6px;
+  transition: opacity 0.15s ease;
+}
+
+.photo-trigger:hover .moment-img,
+.photo-trigger:hover .event-photo-img {
+  opacity: 0.92;
+}
+
+.moment-caption {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.moment-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.moment-title:hover {
+  color: var(--link);
+}
+
+.moment-meta {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Research Subpage (research.html) — Margin Sticky TOC (Zero Width Compression)
+   ========================================================================== */
+.research-layout {
+  position: relative;
+}
+
+.research-sidebar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(100% + 24px);
+  width: 148px;
+}
+
+.research-toc {
+  position: sticky;
+  top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-left: 1px solid var(--border);
+}
+
+.toc-link {
+  display: block;
+  padding: 5px 0 5px 12px;
+  margin-left: -1px;
+  border-left: 2px solid transparent;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.toc-link:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.toc-link.is-active {
+  color: var(--ink);
+  font-weight: 700;
+  border-left-color: var(--link);
+}
+
+.research-main {
+  width: 100%;
+  min-width: 0;
+}
+
+.research-main .content-section {
+  scroll-margin-top: 28px;
+}
+
+.theme-block {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.theme-block:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.theme-block--split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.theme-text-col {
+  min-width: 0;
+}
+
+.theme-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.theme-keywords {
+  font-family: var(--font-main);
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.theme-summary {
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.66;
+}
+
+.theme-figure {
+  margin: 0;
+}
+
+.theme-figure-trigger {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  padding: 6px;
+  transition: border-color 0.15s ease;
+}
+
+.theme-figure-trigger:hover {
+  border-color: var(--link);
+}
+
+.diagram-block {
+  margin: 18px 0 12px;
+}
+
+.diagram-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+}
+
+.diagram-img--zoom2x {
+  aspect-ratio: 1.8 / 1;
+  object-fit: cover;
+  object-position: 56% 50%;
+}
+
+.diagram-caption {
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.code-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.code-item {
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.66;
+}
+
+.code-item:last-child {
+  margin-bottom: 0;
+}
+
+.code-name {
+  font-family: var(--font-main);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.code-sep {
+  color: var(--ink-muted);
+  margin: 0 5px;
+}
+
+.code-summary {
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   Events Subpage (events.html) — Compact Instagram-Style Photo Grid
+   ========================================================================== */
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 20px;
+}
+
+.ig-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ig-photo-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #F3F4F6;
+}
+
+.ig-photo-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.ig-photo-trigger:hover .ig-photo-img {
+  transform: scale(1.03);
+}
+
+.ig-hover-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(17, 24, 39, 0.58) 0%, rgba(17, 24, 39, 0) 48%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 10px 12px;
+  pointer-events: none;
+}
+
+.ig-photo-trigger:hover .ig-hover-overlay {
+  opacity: 1;
+}
+
+.ig-hover-meta {
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.ig-caption {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ig-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.ig-title:hover {
+  color: var(--link);
+}
+
+.ig-meta {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   Lightbox Modal
+   ========================================================================== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(17, 24, 39, 0.82);
+}
+
+.lightbox-dialog {
+  position: relative;
+  z-index: 1;
+  max-width: min(1120px, 96vw);
+  max-height: 92vh;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background-color: #F3F4F6;
+}
+
+.lightbox-media-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 74vh;
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-nav[hidden] {
+  display: none;
+}
+
+.lightbox-prev {
+  left: 10px;
+}
+
+.lightbox-next {
+  right: 10px;
+}
+
+.lightbox-meta {
+  padding: 2px 4px;
+}
+
+.lightbox-header-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.lightbox-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.lightbox-link {
+  font-size: 14px;
+  color: var(--link);
+  white-space: nowrap;
+}
+
+.lightbox-caption {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 22px 0 36px;
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+/* ==========================================================================
+   Mobile Responsive (<= 640px)
+   ========================================================================== */
+@media (max-width: 1340px) {
+  .research-sidebar {
+    position: static;
+    width: auto;
+    margin-bottom: 24px;
+  }
+
+  .research-toc {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    border-left: none;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+  }
+
+  .toc-link {
+    padding: 0;
+    margin-left: 0;
+    border-left: none;
+  }
+
+  .toc-link.is-active {
+    color: var(--link);
+  }
+}
+
+@media (max-width: 760px) {
+  .theme-block--split {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ig-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    padding: 0 18px;
+  }
+
+  .site-header {
+    padding: 20px 0 14px;
+  }
+
+  .header-row {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .site-nav {
+    gap: 14px;
+    font-size: 15px;
+  }
+
+  main {
+    padding-top: 28px;
+    padding-bottom: 52px;
+  }
+
+  .content-section {
+    margin-top: 40px;
+  }
+
+  .hero-split {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .hero-media-col {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .hero-portrait {
+    width: 104px;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  .slash-links {
+    margin-top: 0;
+  }
+
+  .news-item {
+    grid-template-columns: 66px minmax(0, 1fr);
+    gap: 8px;
+    font-size: 15px;
+  }
+
+  .moments-grid,
+  .ig-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media print {
+  .site-header,
+  .lightbox {
+    display: none !important;
+  }
+
+  body {
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+}

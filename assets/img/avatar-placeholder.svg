@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="avatar-title avatar-desc">
+  <title id="avatar-title">Yongxin Kong Monogram</title>
+  <desc id="avatar-desc">Minimalist academic portrait placeholder with initials YK</desc>
+  <rect width="240" height="240" rx="12" fill="#F3F4F6" />
+  <rect x="8" y="8" width="224" height="224" rx="8" fill="none" stroke="#E5E7EB" stroke-width="1.5" />
+  <text
+    x="120"
+    y="134"
+    text-anchor="middle"
+    fill="#1E3A5F"
+    font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="68"
+    font-weight="600"
+    letter-spacing="2"
+  >YK</text>
+  <line x1="94" y1="154" x2="146" y2="154" stroke="#0F766E" stroke-width="2" stroke-linecap="round" />
+</svg>
