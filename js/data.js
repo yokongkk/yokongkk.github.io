@@ -19,19 +19,15 @@ export const SITE_CONFIG = {
 export const WHATS_NEW = [
   {
     date: "2026.11",
-    html: 'Co-presenting <a href="https://berlinscienceweek.com/programme/multiscale-human-touchpoints-0" target="_blank" rel="noopener noreferrer">Multiscale Human Touchpoints</a> (HRA&ndash;HuBMAP &times; HPO with Katy B&ouml;rner &amp; Peter Robinson) at Berlin Science Week!'
+    html: 'Contributing to <a href="https://berlinscienceweek.com/programme/multiscale-human-touchpoints-0" target="_blank" rel="noopener noreferrer">Multiscale Human Touchpoints</a> (HRA&ndash;HuBMAP &times; HPO with Katy B&ouml;rner &amp; Peter Robinson) at Berlin Science Week!'
   },
   {
     date: "2026.11",
-    html: 'New preprint on 10 Cell Ontology (CL) crosswalks &amp; Supertree across 81 organs with Nicole Vasilevsky (<a href="https://arxiv.org/abs/2611.05888" target="_blank" rel="noopener noreferrer">arXiv</a>).'
-  },
-  {
-    date: "2026.10",
-    html: 'Launched HPO clinical phenotype figure extraction collaboration with Prof. Peter Robinson.'
+    html: 'New preprint on 10 Cell Ontology crosswalks &amp; Supertree across 81 organs with Nicole Vasilevsky (<a href="https://arxiv.org/abs/2611.05888" target="_blank" rel="noopener noreferrer">arXiv</a>).'
   },
   {
     date: "2026.09",
-    html: 'First &amp; co-corresponding author paper HRAftu-LM-RAG (244K papers, 1.39M figures, 264 ontologies) published in <em>Communications Biology</em>!'
+    html: 'First &amp; co-corresponding author paper HRAftu-LM-RAG (244K papers, 1.39M figures, 264 ontologies) published in <em><a href="https://doi.org/10.1038/s42003-026-10850-4" target="_blank" rel="noopener noreferrer">Communications Biology</a></em>!'
   },
   {
     date: "2025.06",
@@ -39,7 +35,7 @@ export const WHATS_NEW = [
   },
   {
     date: "2025.04",
-    html: 'Co-authored the flagship HuBMAP 3D Human Reference Atlas paper in <em>Nature Methods</em>.'
+    html: 'Co-authored the HuBMAP 3D Human Reference Atlas paper in <em><a href="https://doi.org/10.1038/s41592-024-02563-5" target="_blank" rel="noopener noreferrer">Nature Methods</a></em>.'
   }
 ];
 
