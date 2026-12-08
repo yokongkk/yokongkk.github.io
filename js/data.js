@@ -18,6 +18,10 @@ export const SITE_CONFIG = {
 
 export const WHATS_NEW = [
   {
+    date: "2026.12",
+    html: 'Presenting on the Ontologies panel at the <a href="https://cns-iu.github.io/workshops/2026-24hr/" target="_blank" rel="noopener noreferrer">24-Hour Human Physiology Event</a>.'
+  },
+  {
     date: "2026.11",
     html: 'Contributing to <a href="https://berlinscienceweek.com/programme/multiscale-human-touchpoints-0" target="_blank" rel="noopener noreferrer">Multiscale Human Touchpoints</a> (HRA&ndash;HuBMAP &times; HPO with Katy B&ouml;rner &amp; Peter Robinson) at Berlin Science Week!'
   },
@@ -102,7 +106,7 @@ export const RESEARCH_THEMES = [
     id: "theme-knowledge-extraction",
     title: "AI-Supported & Agentic Knowledge Extraction from Publications and Figures",
     summaryHtml:
-      "I build containerized <strong>LLM, LVM, and ontology-grounded RAG</strong> pipelines (<strong>HRAftu-LM-RAG</strong>, <em>Communications Biology</em>, 2026) that extract structured knowledge from scholarly text and figures while suppressing hallucinations across 264 biomedical ontologies (8.58M+ terms). Across 244,640 PMC articles and 1.39M figures, the workflow curated 331,189 microscopy scale bars, donor metadata, and 1.72M AS+CT+B mentions with verifiable paper- and figure-level provenance.",
+      "I build containerized <strong>LLM, LVM, and ontology-grounded RAG</strong> pipelines (<strong>HRAftu-LM-RAG</strong>, <em>Communications Biology</em>, 2026) that extract structured knowledge from scholarly text and figures while suppressing hallucinations. Across 244,640 PMC articles and 1.39M figures, the workflow curated 331,189 microscopy scale bars, donor metadata, and 1.72M AS+CT+B mentions with verifiable paper- and figure-level provenance.",
     diagram: {
       src: "assets/diagrams/1.svg",
       alt: "AI-Supported and Agentic Knowledge Extraction from Publications and Figures diagram"
@@ -118,7 +122,7 @@ export const RESEARCH_THEMES = [
     id: "theme-heterogeneous-databases",
     title: "Multi-Source Heterogeneous Data Integration & Interoperable Atlas Databases",
     summaryHtml:
-      'Within NIH data coordination initiatives (<strong>HuBMAP HIVE</strong> &amp; <strong>SenNet CODCC</strong>; <em>Nature Methods</em>, 2025), I designed <strong>HRAlit</strong> (<em>Scientific Data</em>, 2024; <em>QSS</em>, 2024)&mdash;an interconnected 22-table relational database (20.9M records, 13.2M linkages) unifying HRA ontologies (Uberon, CL, biomarkers) with 7.1M publications, 897K grants, and 1,816 CZ CELLxGENE and HuBMAP datasets. To automate cross-vocabulary interoperability, we also develop LLM- and RAG-assisted workflows generating <strong>SSSOM</strong> mappings linking <strong>Uberon</strong> and <strong>Cell Ontology (CL)</strong> IDs to <strong>MeSH</strong> terms (<a href="https://github.com/cns-iu/onto-llm-mapping" target="_blank" rel="noopener noreferrer">onto-llm-mapping</a>).',
+      'Within NIH data coordination initiatives (<strong>HuBMAP</strong> &amp; <strong>SenNet</strong>; <em>Nature Methods</em>, 2025), I designed <strong>HRAlit</strong> (<em>Scientific Data</em>, 2024; <em>QSS</em>, 2024)&mdash;an interconnected 22-table relational database (20.9M records, 13.2M linkages) unifying HRA ontologies (Uberon, CL, biomarkers) with 7.1M publications, 897K grants, and 1,816 CZ CELLxGENE and HuBMAP datasets. To automate cross-vocabulary interoperability, we also develop LLM- and RAG-assisted workflows generating <strong>SSSOM</strong> mappings linking <strong>Uberon</strong> and <strong>Cell Ontology (CL)</strong> IDs to <strong>MeSH</strong> terms (<a href="https://github.com/cns-iu/onto-llm-mapping" target="_blank" rel="noopener noreferrer">onto-llm-mapping</a>).',
     diagram: {
       src: "assets/diagrams/2.svg",
       alt: "Multi-Source Heterogeneous Data Integration and Interoperable Atlas Databases diagram"
@@ -154,7 +158,7 @@ export const RESEARCH_THEMES = [
     id: "theme-single-cell-auditing",
     title: "Ontology- & Anatomy-Aware Single-Cell Annotation Crosswalks and Auditing",
     summaryHtml:
-      "Collaborating with <strong>Dr. Nicole Vasilevsky</strong> and <strong>Prof. Katy B&ouml;rner</strong>, we compiled and validated 10 SKOS-typed crosswalks mapping 9 single-cell and spatial annotation tools (47.3M spatial cells) to <strong>Cell Ontology (CL)</strong> across 81 organs (<em>arXiv:2611.05888</em>). Building on this CTann Supertree, I lead <strong>hra-audit</strong> (<em>in preparation</em>) across 34,796 datasets (233.0M cells in HuBMAP, GTEx, and CZ CELLxGENE), resolving silent cell-omission and cross-organ mislabeling biases via <strong>CL DAG hierarchies</strong> and <strong>Uberon / ASCT+B anatomical axioms</strong>.",
+      "Collaborating with <strong>Dr. Nicole Vasilevsky</strong> and <strong>Prof. Katy B&ouml;rner</strong>, we compiled and validated 10 SKOS-typed crosswalks mapping 9 single-cell and spatial annotation tools (47.3M spatial cells) to <strong>Cell Ontology (CL)</strong> across 81 organs (<em>arXiv:2611.05888</em>). Building on this CTann Supertree, I work on <strong>hra-audit</strong> (<em>in preparation</em>) across 34,796 datasets (233.0M cells in HuBMAP, GTEx, and CZ CELLxGENE), aiming to resolve silent cell-omission and cross-organ mislabeling biases via <strong>CL hierarchies</strong> and <strong>Uberon / ASCT+B anatomical axioms</strong>.",
     diagram: {
       src: "assets/diagrams/4.png",
       alt: "Ontology- and Anatomy-Aware Single-Cell Annotation Crosswalks and Auditing diagram",

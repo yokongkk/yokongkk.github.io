@@ -5,7 +5,7 @@ import {
   RESEARCH_THEMES,
   OPEN_SOURCE_ITEMS,
   EVENTS_GALLERY
-} from "./data.js?v=20261207c";
+} from "./data.js?v=20261208";
 
 function escapeHtml(str) {
   return String(str)
