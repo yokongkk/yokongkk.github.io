@@ -372,7 +372,9 @@ function renderResearchPage() {
               data-photo-caption="${escapeHtml(theme.diagram.caption || "")}"
               aria-label="Inspect figure: ${escapeHtml(theme.title)}"
             >
-              <img src="${escapeHtml(theme.diagram.src)}" alt="${escapeHtml(theme.diagram.alt)}" class="diagram-img ${theme.diagram.zoom2x ? "diagram-img--zoom2x" : ""}" loading="lazy" />
+              <span class="diagram-crop-box">
+                <img src="${escapeHtml(theme.diagram.src)}" alt="${escapeHtml(theme.diagram.alt)}" class="diagram-img ${theme.diagram.zoom2x ? "diagram-img--zoom2x" : ""}" loading="lazy" />
+              </span>
             </button>
             ${theme.diagram.caption ? `<figcaption class="diagram-caption">${escapeHtml(theme.diagram.caption)}</figcaption>` : ""}
           </figure>`
